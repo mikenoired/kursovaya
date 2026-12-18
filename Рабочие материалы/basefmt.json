@@ -1,0 +1,63 @@
+{
+    "commands":  [
+                     {
+                         "command":  "select.all"
+                     },
+                     {
+                         "params":  {
+                                        "eastAsia":  "Times New Roman",
+                                        "name":  "Times New Roman"
+                                    },
+                         "command":  "format.font"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.justify"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1.5
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  35.4
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "section":  {
+                                                        "marginBottom":  56.7,
+                                                        "marginRight":  28.3,
+                                                        "pageW":  595.3,
+                                                        "marginLeft":  85,
+                                                        "pageH":  841.9,
+                                                        "marginTop":  56.7
+                                                    }
+                                    },
+                         "command":  "layout.pageSetup"
+                     },
+                     {
+                         "params":  {
+                                        "align":  "center",
+                                        "position":  "bottom"
+                                    },
+                         "command":  "insert.pageNumber"
+                     },
+                     {
+                         "command":  "layout.differentFirstPage"
+                     }
+                 ],
+    "save":  [
+                 "Курсовая_работа_Веткаль_ММ.docx"
+             ]
+}

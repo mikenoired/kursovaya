@@ -1,0 +1,14 @@
+{
+    "commands":  [
+                     {
+                         "params":  {
+                                        "text":  "[1; 2]",
+                                        "with":  "[1, с. 139–153; 2, с. 181–216]"
+                                    },
+                         "command":  "edit.replaceAll"
+                     }
+                 ],
+    "save":  [
+                 "C:\\Users\\drugger\\Documents\\курсач\\Курсовая_работа_Веткаль_ММ.docx"
+             ]
+}

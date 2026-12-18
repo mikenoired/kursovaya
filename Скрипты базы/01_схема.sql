@@ -1,0 +1,18 @@
+﻿CREATE TABLE [Подразделения] ([Код_подразделения] COUNTER, [Название] TEXT(255), CONSTRAINT [PK_Подразделения] PRIMARY KEY ([Код_подразделения]));
+CREATE TABLE [Сотрудники] ([Табельный_номер] COUNTER, [ФИО] TEXT(255), [Должность] TEXT(255), [Код_подразделения] LONG NOT NULL, CONSTRAINT [PK_Сотрудники] PRIMARY KEY ([Табельный_номер]));
+CREATE TABLE [Категории] ([Код_категории] COUNTER, [Название] TEXT(100) NOT NULL, [Описание] TEXT(255), CONSTRAINT [PK_Категории] PRIMARY KEY ([Код_категории]));
+CREATE TABLE [Оборудование] ([Инвентарный_номер] COUNTER, [Наименование] TEXT(255) NOT NULL, [Модель] TEXT(255), [Стоимость] DOUBLE, [Статус] TEXT(255), [Табельный_номер] LONG NOT NULL, [Код_категории] LONG NOT NULL, [Серийный_номер] TEXT(50), [Дата_приобретения] DATETIME, [Кабинет] TEXT(30), CONSTRAINT [PK_Оборудование] PRIMARY KEY ([Инвентарный_номер]));
+CREATE INDEX [IX_Оборудование_Категория] ON [Оборудование] ([Код_категории]);
+CREATE INDEX [IX_Оборудование_Сотрудник] ON [Оборудование] ([Табельный_номер]);
+CREATE TABLE [Обслуживание] ([Код_ремонта] COUNTER, [Инвентарный_номер] LONG NOT NULL, [Дата_ремонта] DATETIME NOT NULL, [Описание] TEXT(255), [Стоимость_ремонта] DOUBLE, CONSTRAINT [PK_Обслуживание] PRIMARY KEY ([Код_ремонта]));
+CREATE INDEX [IX_Обслуживание_Оборудование] ON [Обслуживание] ([Инвентарный_номер]);
+CREATE TABLE [Перемещения] ([Код_перемещения] COUNTER, [Инвентарный_номер] LONG NOT NULL, [Дата_перемещения] DATETIME NOT NULL, [Кабинет_откуда] TEXT(30), [Кабинет_куда] TEXT(30), [Ответственный_до] LONG, [Ответственный_после] LONG, [Основание] TEXT(255), CONSTRAINT [PK_Перемещения] PRIMARY KEY ([Код_перемещения]));
+CREATE INDEX [IX_Перемещения_Дата] ON [Перемещения] ([Дата_перемещения]);
+CREATE INDEX [IX_Перемещения_Оборудование] ON [Перемещения] ([Инвентарный_номер]);
+ALTER TABLE [Оборудование] ADD CONSTRAINT [КатегорииОборудование] FOREIGN KEY ([Код_категории]) REFERENCES [Категории] ([Код_категории]);
+ALTER TABLE [Обслуживание] ADD CONSTRAINT [ОборудованиеОбслуживание] FOREIGN KEY ([Инвентарный_номер]) REFERENCES [Оборудование] ([Инвентарный_номер]);
+ALTER TABLE [Перемещения] ADD CONSTRAINT [ОборудованиеПеремещения] FOREIGN KEY ([Инвентарный_номер]) REFERENCES [Оборудование] ([Инвентарный_номер]);
+ALTER TABLE [Перемещения] ADD CONSTRAINT [ОтветственныйДоПеремещения] FOREIGN KEY ([Ответственный_до]) REFERENCES [Сотрудники] ([Табельный_номер]);
+ALTER TABLE [Перемещения] ADD CONSTRAINT [ОтветственныйПослеПеремещения] FOREIGN KEY ([Ответственный_после]) REFERENCES [Сотрудники] ([Табельный_номер]);
+ALTER TABLE [Сотрудники] ADD CONSTRAINT [ПодразделенияСотрудники] FOREIGN KEY ([Код_подразделения]) REFERENCES [Подразделения] ([Код_подразделения]);
+ALTER TABLE [Оборудование] ADD CONSTRAINT [СотрудникиОборудование] FOREIGN KEY ([Табельный_номер]) REFERENCES [Сотрудники] ([Табельный_номер]);

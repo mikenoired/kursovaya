@@ -1,0 +1,37 @@
+{
+    "commands":  [
+                     {
+                         "params":  {
+                                        "chr":  {
+                                                    "bold":  true,
+                                                    "color":  "000000"
+                                                },
+                                        "style":  "Heading1"
+                                    },
+                         "command":  "styles.modify"
+                     },
+                     {
+                         "params":  {
+                                        "chr":  {
+                                                    "bold":  true,
+                                                    "color":  "000000"
+                                                },
+                                        "style":  "Heading2"
+                                    },
+                         "command":  "styles.modify"
+                     },
+                     {
+                         "params":  {
+                                        "chr":  {
+                                                    "bold":  true,
+                                                    "color":  "000000"
+                                                },
+                                        "style":  "Heading3"
+                                    },
+                         "command":  "styles.modify"
+                     }
+                 ],
+    "save":  [
+                 "Курсовая_работа_Веткаль_ММ.docx"
+             ]
+}

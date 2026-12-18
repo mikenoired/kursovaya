@@ -1,0 +1,1 @@
+{"commands":[{"params":{"text":"__TOC__"},"command":"edit.find"},{"params":{"text":"__TOC__","with":""},"command":"edit.replace"},{"params":{"levels":3,"headingStyles":true,"tabLeader":"dot","pageNumbers":true,"rightAlign":true,"outlineLevels":false,"title":""},"command":"references.toc"}],"save":["Курсовая_работа_Веткаль_ММ.docx"]}

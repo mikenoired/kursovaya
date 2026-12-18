@@ -1,0 +1,667 @@
+{
+    "commands":  [
+                     {
+                         "params":  {
+                                        "text":  "МИНИСТЕРСТВО НАУКИ И ВЫСШЕГО ОБРАЗОВАНИЯ РОССИЙСКОЙ ФЕДЕРАЦИИ",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  12
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignCenter"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ ВЫСШЕГО ОБРАЗОВАНИЯ",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  12
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignCenter"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "«ДОНСКОЙ ГОСУДАРСТВЕННЫЙ ТЕХНИЧЕСКИЙ УНИВЕРСИТЕТ»",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  12
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignCenter"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Институт технологий (филиал) ДГТУ в г. Волгодонске Ростовской области",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  12
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignCenter"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Факультет «Технологий и менеджмента»",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  12
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignCenter"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Кафедра «Технического сервиса и информационных технологий»",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  12
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignCenter"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Дисциплина: «Управление данными»",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Форма обучения:",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Направление подготовки 09.03.02",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Направленность (профиль):",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Обозначение курсовой работы:",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Выполнил: студент 3 курса группы ИС31В",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Веткаль Михаил Максимович",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Руководитель: учёная степень",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Фамилия и инициалы:",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Дата сдачи:",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Дата защиты:",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignLeft"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "КУРСОВАЯ РАБОТА",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  18
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignCenter"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Тема: «Проектирование базы данных для учёта средств вычислительной и оргтехники в организации»",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  16
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignCenter"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Волгодонск, 2026",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "select.paragraph"
+                     },
+                     {
+                         "params":  {
+                                        "size":  14
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "command":  "para.alignCenter"
+                     },
+                     {
+                         "params":  {
+                                        "left":  0,
+                                        "right":  0,
+                                        "firstLine":  0
+                                    },
+                         "command":  "para.indents"
+                     },
+                     {
+                         "params":  {
+                                        "value":  1
+                                    },
+                         "command":  "para.lineSpacing"
+                     }
+                 ],
+    "save":  [
+                 "Курсовая_работа_Веткаль_ММ.docx"
+             ]
+}

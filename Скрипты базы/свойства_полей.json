@@ -1,0 +1,242 @@
+﻿[
+    {
+        "field":  "Код_подразделения",
+        "table":  "Подразделения",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Название",
+        "table":  "Подразделения",
+        "property":  "AllowZeroLength",
+        "value":  true
+    },
+    {
+        "field":  "Табельный_номер",
+        "table":  "Сотрудники",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "ФИО",
+        "table":  "Сотрудники",
+        "property":  "AllowZeroLength",
+        "value":  true
+    },
+    {
+        "field":  "Должность",
+        "table":  "Сотрудники",
+        "property":  "AllowZeroLength",
+        "value":  true
+    },
+    {
+        "field":  "Код_подразделения",
+        "table":  "Сотрудники",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Код_категории",
+        "table":  "Категории",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Название",
+        "table":  "Категории",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Описание",
+        "table":  "Категории",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Инвентарный_номер",
+        "table":  "Оборудование",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Наименование",
+        "table":  "Оборудование",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Модель",
+        "table":  "Оборудование",
+        "property":  "AllowZeroLength",
+        "value":  true
+    },
+    {
+        "field":  "Стоимость",
+        "table":  "Оборудование",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Стоимость",
+        "table":  "Оборудование",
+        "property":  "DefaultValue",
+        "value":  "0"
+    },
+    {
+        "field":  "Стоимость",
+        "table":  "Оборудование",
+        "property":  "Format",
+        "value":  "#,##0.00 ₽;-#,##0.00 ₽"
+    },
+    {
+        "field":  "Стоимость",
+        "table":  "Оборудование",
+        "property":  "ValidationRule",
+        "value":  "\u003e=0\u0000"
+    },
+    {
+        "field":  "Стоимость",
+        "table":  "Оборудование",
+        "property":  "ValidationText",
+        "value":  "Стоимость не может быть отрицательной."
+    },
+    {
+        "field":  "Статус",
+        "table":  "Оборудование",
+        "property":  "AllowZeroLength",
+        "value":  true
+    },
+    {
+        "field":  "Табельный_номер",
+        "table":  "Оборудование",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Код_категории",
+        "table":  "Оборудование",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Серийный_номер",
+        "table":  "Оборудование",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Дата_приобретения",
+        "table":  "Оборудование",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Кабинет",
+        "table":  "Оборудование",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Код_ремонта",
+        "table":  "Обслуживание",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Инвентарный_номер",
+        "table":  "Обслуживание",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Дата_ремонта",
+        "table":  "Обслуживание",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Описание",
+        "table":  "Обслуживание",
+        "property":  "AllowZeroLength",
+        "value":  true
+    },
+    {
+        "field":  "Стоимость_ремонта",
+        "table":  "Обслуживание",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Стоимость_ремонта",
+        "table":  "Обслуживание",
+        "property":  "DefaultValue",
+        "value":  "0"
+    },
+    {
+        "field":  "Стоимость_ремонта",
+        "table":  "Обслуживание",
+        "property":  "Format",
+        "value":  "#,##0.00 ₽;-#,##0.00 ₽"
+    },
+    {
+        "field":  "Стоимость_ремонта",
+        "table":  "Обслуживание",
+        "property":  "ValidationRule",
+        "value":  "\u003e=0\u0000"
+    },
+    {
+        "field":  "Стоимость_ремонта",
+        "table":  "Обслуживание",
+        "property":  "ValidationText",
+        "value":  "Стоимость не может быть отрицательной."
+    },
+    {
+        "field":  "Код_перемещения",
+        "table":  "Перемещения",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Инвентарный_номер",
+        "table":  "Перемещения",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Дата_перемещения",
+        "table":  "Перемещения",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Кабинет_откуда",
+        "table":  "Перемещения",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Кабинет_куда",
+        "table":  "Перемещения",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Ответственный_до",
+        "table":  "Перемещения",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Ответственный_после",
+        "table":  "Перемещения",
+        "property":  "AllowZeroLength",
+        "value":  false
+    },
+    {
+        "field":  "Основание",
+        "table":  "Перемещения",
+        "property":  "AllowZeroLength",
+        "value":  false
+    }
+]

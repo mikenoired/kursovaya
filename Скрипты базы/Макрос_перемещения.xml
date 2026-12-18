@@ -1,0 +1,25 @@
+<DataMacros xmlns="http://schemas.microsoft.com/office/accessservices/2009/11/application">
+  <DataMacro Event="BeforeChange"><Statements>
+    <ConditionalBlock><If><Condition>[IsInsert]</Condition><Statements>
+      <ConditionalBlock><If><Condition>IsNull([Ответственный_после]) Or IsNull([Кабинет_куда]) Or Len(Trim(Nz([Кабинет_куда],"")))=0</Condition><Statements>
+        <Action Name="RaiseError"><Argument Name="Number">1001</Argument><Argument Name="Description">Укажите нового ответственного и кабинет назначения.</Argument></Action>
+      </Statements></If></ConditionalBlock>
+      <Action Name="SetLocalVar"><Argument Name="Name">vInv</Argument><Argument Name="Value">[Инвентарный_номер]</Argument></Action>
+      <Action Name="SetLocalVar"><Argument Name="Name">vDate</Argument><Argument Name="Value">[Дата_перемещения]</Argument></Action>
+      <LookUpRecord><Data Alias="later"><Reference>Перемещения</Reference><WhereCondition>[Инвентарный_номер]=[vInv] And [Дата_перемещения]&gt;[vDate]</WhereCondition></Data><Statements>
+        <Action Name="RaiseError"><Argument Name="Number">1002</Argument><Argument Name="Description">Дата раньше последнего перемещения этого оборудования.</Argument></Action>
+      </Statements></LookUpRecord>
+    </Statements></If></ConditionalBlock>
+  </Statements></DataMacro>
+  <DataMacro Event="AfterInsert"><Statements>
+    <Action Name="SetLocalVar"><Argument Name="Name">vInv</Argument><Argument Name="Value">[Инвентарный_номер]</Argument></Action>
+    <Action Name="SetLocalVar"><Argument Name="Name">vOwner</Argument><Argument Name="Value">[Ответственный_после]</Argument></Action>
+    <Action Name="SetLocalVar"><Argument Name="Name">vCab</Argument><Argument Name="Value">[Кабинет_куда]</Argument></Action>
+    <LookUpRecord><Data Alias="eq"><Reference>Оборудование</Reference><WhereCondition>[Инвентарный_номер]=[vInv]</WhereCondition></Data><Statements>
+      <EditRecord><Data Alias="eq"/><Statements>
+        <Action Name="SetField"><Argument Name="Field">Табельный_номер</Argument><Argument Name="Value">[vOwner]</Argument></Action>
+        <Action Name="SetField"><Argument Name="Field">Кабинет</Argument><Argument Name="Value">[vCab]</Argument></Action>
+      </Statements></EditRecord>
+    </Statements></LookUpRecord>
+  </Statements></DataMacro>
+</DataMacros>

@@ -1,0 +1,28 @@
+{
+    "commands":  [
+                     {
+                         "params":  {
+                                        "text":  "Заключение\t32",
+                                        "with":  "Заключение\t33"
+                                    },
+                         "command":  "edit.replaceAll"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Список использованной литературы\t33",
+                                        "with":  "Список использованной литературы\t34"
+                                    },
+                         "command":  "edit.replaceAll"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Приложения\t34",
+                                        "with":  "Приложения\t35"
+                                    },
+                         "command":  "edit.replaceAll"
+                     }
+                 ],
+    "save":  [
+                 "C:\\Users\\drugger\\Documents\\курсач\\Курсовая_работа_Веткаль_ММ.docx"
+             ]
+}

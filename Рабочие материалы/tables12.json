@@ -1,0 +1,71 @@
+{
+    "commands":  [
+                     {
+                         "params":  {
+                                        "text":  "Организационные единицы",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "table.selectTable"
+                     },
+                     {
+                         "params":  {
+                                        "size":  12
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Обслуживание.Дата_ремонта",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "table.selectTable"
+                     },
+                     {
+                         "params":  {
+                                        "size":  12
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "Повторный инвентарный номер не создаёт вторую карточку",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "table.selectTable"
+                     },
+                     {
+                         "params":  {
+                                        "size":  12
+                                    },
+                         "command":  "format.size"
+                     },
+                     {
+                         "params":  {
+                                        "text":  "104 800",
+                                        "matchCase":  true
+                                    },
+                         "command":  "edit.find"
+                     },
+                     {
+                         "command":  "table.selectTable"
+                     },
+                     {
+                         "params":  {
+                                        "size":  12
+                                    },
+                         "command":  "format.size"
+                     }
+                 ],
+    "save":  [
+                 "Курсовая_работа_Веткаль_ММ.docx"
+             ]
+}
